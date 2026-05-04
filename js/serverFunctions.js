@@ -1,4 +1,4 @@
-const url = 'https://crm-system.onrender.com';
+const url = 'https://crm-backend-y4ut.onrender.com';
 
 export async function serverAddClients(obj) {
   let response = await fetch(url + '/api/clients', {
